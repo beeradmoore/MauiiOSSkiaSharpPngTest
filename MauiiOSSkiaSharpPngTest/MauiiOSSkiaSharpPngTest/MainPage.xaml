@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MauiiOSSkiaSharpPngTest"
+             x:Class="MauiiOSSkiaSharpPngTest.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+            <Label Text="Should be 4,933 bytes" />
+            <Image Source="png_from_images.png" BackgroundColor="Orange" WidthRequest="256" HeightRequest="256" HorizontalOptions="Center" />
+            <local:SkiaBasedImageView Source="png_from_images.png" BackgroundColor="Orange" WidthRequest="256" HeightRequest="256"  />
+            
+            <Label Text="Should be 4,216 bytes" />
+            <Image Source="png_from_raw.png" BackgroundColor="OrangeRed" WidthRequest="256" HeightRequest="256" HorizontalOptions="Center" />
+            <local:SkiaBasedImageView Source="png_from_raw.png" BackgroundColor="OrangeRed" WidthRequest="256" HeightRequest="256"  />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
